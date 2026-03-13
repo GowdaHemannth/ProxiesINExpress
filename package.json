@@ -1,0 +1,19 @@
+{
+  "name": "basicbackend",
+  "version": "1.0.0",
+  "description": "a basic app to understand the express",
+  "keywords": [
+    "node",
+    "basicbackend"
+  ],
+  "license": "ISC",
+  "author": "Hemanth",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
